@@ -1,0 +1,6 @@
+{
+  "name": "Guaraní Max - Link de Bio",
+  "description": "Enlace de biografía interactivo para tienda de suplementos paraguaya con catálogo, asesoramiento de WhatsApp y promociones exclusivas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
